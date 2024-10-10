@@ -9,7 +9,6 @@
 /vendor/*
 .nyc_output
 .idea/
-.vscode/
 /dump.rdb
 /public/skins
 /tmp_build
@@ -63,3 +62,4 @@ stats.json
 !.yarn/sdks
 !.yarn/versions
 
+config.bat

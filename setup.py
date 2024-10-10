@@ -2,6 +2,8 @@
 import platform
 import subprocess
 
+import utils.transport
+import utils.session
 print ("WARNING! This is a work in progress script. It has been tested to work for Fedora and debian-based systems. \
   There are individual operating system dependent scripts being called from this one. \
   You can find them in setup directory. The script for windows is still not complete. \
